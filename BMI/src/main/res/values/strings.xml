@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">EECS1022 W18 Lab1: BMI Calculator</string>
+
+    <string-array name="Weight">
+        <item>Pounds</item>
+        <item>Kilograms</item>
+    </string-array>
+
+    <string-array name="Height">
+        <item>Inches</item>
+        <item>Metres</item>
+    </string-array>
+</resources>
